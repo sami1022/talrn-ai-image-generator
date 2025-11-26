@@ -1,0 +1,9 @@
+{
+  "prompt": "a futuristic neon city at sunset, flying cars, glowing holograms, cinematic lighting, ultra-detailed, 4k, science fiction, Van Gogh style, highly detailed, professional, 4k",
+  "negative_prompt": "blurry, low quality, distorted face, extra limbs, watermark, grainy, low resolution",
+  "style": "Van Gogh style",
+  "guidance_scale": 7.5,
+  "seed": 30,
+  "timestamp": "20251126T170328Z",
+  "filename": "generated\\Studio Lighting_20251126T170328Z_0.png"
+}

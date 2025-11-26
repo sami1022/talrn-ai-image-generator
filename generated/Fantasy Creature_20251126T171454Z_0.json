@@ -1,0 +1,9 @@
+{
+  "prompt": "a majestic dragon flying through a stormy sky, glowing embers, dramatic lighting, highly detailed digital art, fantasy concept art, oil painting, highly detailed, professional, 4k",
+  "negative_prompt": "blurry, low quality, distorted face, extra limbs, watermark, grainy, low resolution",
+  "style": "oil painting",
+  "guidance_scale": 7.5,
+  "seed": 30,
+  "timestamp": "20251126T171454Z",
+  "filename": "generated\\Fantasy Creature_20251126T171454Z_0.png"
+}

@@ -1,0 +1,9 @@
+{
+  "prompt": "a cute anime girl standing under cherry blossom trees, soft pastel colors, beautiful eyes, high detail, anime style illustration, cartoon, highly detailed, professional, 4k",
+  "negative_prompt": "blurry, low quality, distorted face, extra limbs, watermark, grainy, low resolution",
+  "style": "cartoon",
+  "guidance_scale": 7.5,
+  "seed": 30,
+  "timestamp": "20251126T171144Z",
+  "filename": "generated\\Anime Style_20251126T171144Z_0.png"
+}

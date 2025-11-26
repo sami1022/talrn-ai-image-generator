@@ -1,0 +1,9 @@
+{
+  "prompt": "portrait of a young woman in soft studio lighting, hyperrealistic, detailed skin texture, sharp focus, 85mm photography, depth of field, photorealistic, highly detailed, professional, 4k",
+  "negative_prompt": "blurry, low quality, distorted face, extra limbs, watermark, grainy, low resolution",
+  "style": "photorealistic",
+  "guidance_scale": 7.5,
+  "seed": 30,
+  "timestamp": "20251126T170557Z",
+  "filename": "generated\\Lighting_20251126T170557Z_0.png"
+}

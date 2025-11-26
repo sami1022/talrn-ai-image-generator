@@ -1,0 +1,9 @@
+{
+  "prompt": "a fantastical landscape with castles, cartoon, highly detailed, professional, 4k",
+  "negative_prompt": "",
+  "style": "cartoon",
+  "guidance_scale": 7.5,
+  "seed": 145,
+  "timestamp": "20251126T115611Z",
+  "filename": "generated\\myimge_20251126T115611Z_0.png"
+}

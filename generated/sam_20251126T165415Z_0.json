@@ -1,0 +1,9 @@
+{
+  "prompt": "a fantastical landscape with castles, Van Gogh style, highly detailed, professional, 4k",
+  "negative_prompt": "",
+  "style": "Van Gogh style",
+  "guidance_scale": 7.5,
+  "seed": 5478,
+  "timestamp": "20251126T165415Z",
+  "filename": "generated\\sam_20251126T165415Z_0.png"
+}

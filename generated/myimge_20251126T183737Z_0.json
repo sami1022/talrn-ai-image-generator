@@ -1,0 +1,10 @@
+{
+  "prompt": "a fantastical landscape with castles, highly detailed, professional",
+  "negative_prompt": null,
+  "style": "",
+  "guidance_scale": 7.5,
+  "seed": 145,
+  "timestamp": "20251126T183737Z",
+  "filename": "generated\\myimge_20251126T183737Z_0.png",
+  "steps": 20
+}

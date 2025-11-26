@@ -1,0 +1,8 @@
+flask
+torch
+diffusers[torch]
+transformers
+accelerate
+safetensors
+pillow
+python-dotenv

@@ -1,0 +1,21 @@
+# Virtual environment
+venv/
+venv310/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+*.DS_Store
+Thumbs.db
+
+# Local files
+index.html
+*.zip
+
+# Generated images (optional keep sample)
+generated/*.png
+generated/*.jpg

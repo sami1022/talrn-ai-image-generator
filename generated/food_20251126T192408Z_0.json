@@ -1,0 +1,10 @@
+{
+  "prompt": "a fat 4k girl eating food, photorealistic, highly detailed, professional",
+  "negative_prompt": null,
+  "style": "photorealistic",
+  "guidance_scale": 7.5,
+  "seed": 150,
+  "timestamp": "20251126T192408Z",
+  "filename": "generated\\food_20251126T192408Z_0.png",
+  "steps": 20
+}

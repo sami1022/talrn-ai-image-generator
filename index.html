@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>AI Image Generator</title>
+    <style>
+      body { font-family: Arial, sans-serif; margin: 20px; }
+      label { display:block; margin-top:8px; }
+      textarea { width: 100%; max-width:800px; }
+      input, select { margin-top:4px; }
+      #result img { margin:10px; border:1px solid #ddd; }
+      #spinner { display:none; }
+    </style>
+  </head>
+  <body>
+    <h1>AI Image Generator</h1>
+    <form id="gen-form">
+      <label>Prompt</label>
+      <textarea name="prompt" rows="3">a fantastical landscape with castles</textarea>
+
+      <label>Negative prompt (optional)</label>
+      <input type="text" name="negative_prompt" placeholder="lowres, text, deformed">
+
+      <label>Style</label>
+      <select name="style">
+        <option value="">(none)</option>
+        <option>photorealistic</option>
+        <option>cartoon</option>
+        <option>oil painting</option>
+        <option>Van Gogh style</option>
+      </select>
+
+      <label>Number of images</label>
+      <input type="number" name="num_images" value="1" min="1" max="4">
+
+      <label>Guidance scale</label>
+      <input type="number" name="guidance_scale" value="7.5" step="0.5">
+
+      <label>Seed (optional)</label>
+      <input type="text" name="seed" placeholder="123456">
+
+      <label>Filename base (optional)</label>
+      <input type="text" name="filename_base" placeholder="myimage">
+
+      <div style="margin-top:12px;">
+        <button type="submit">Generate</button>
+      </div>
+    </form>
+
+    <div id="status" style="margin-top:16px;"></div>
+    <div id="result" style="margin-top:16px;"></div>
+
+    <script>
+      const form = document.getElementById('gen-form');
+      const status = document.getElementById('status');
+      const result = document.getElementById('result');
+
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        status.innerText = '';
+        result.innerHTML = '';
+
+        const fd = new FormData(form);
+        const num = parseInt(fd.get('num_images') || '1');
+        // quick naive estimate
+        const estSeconds = num * 10;
+        status.innerText = `Uploading... Estimated generation time: ~${estSeconds}s (may vary)`;
+
+        try {
+          const res = await fetch('/generate', { method: 'POST', body: fd });
+          const data = await res.json();
+          if (!res.ok) {
+            status.innerText = 'Error: ' + (data.error || 'Unknown error');
+            return;
+          }
+
+          status.innerText = `Done — ${data.files.length} image(s) generated. Scroll down to view.`;
+          data.files.forEach(path => {
+            const img = document.createElement('img');
+            // path is like generated/filename.png — use absolute URL
+            img.src = path;
+            img.width = 420;
+            result.appendChild(img);
+
+            // Download link
+            const a = document.createElement('a');
+            a.href = path;
+            a.download = path.split('/').pop();
+            a.innerText = ' Download ';
+            result.appendChild(a);
+          });
+        } catch (err) {
+          status.innerText = 'Error: ' + err;
+        }
+      });
+    </script>
+  </body>
+</html>
